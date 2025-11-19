@@ -20,7 +20,7 @@ A simple web-based **Simon Says** game built with HTML, CSS, and JavaScript. The
 ---
 
 ## Demo
-You can play the game by opening `rules.html` or `game.html` in your browser.
+You can play the game by opening `rules.html` in your browser.
 
 ---
 
