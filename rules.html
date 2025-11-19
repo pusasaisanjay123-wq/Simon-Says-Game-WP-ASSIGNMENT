@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simon Says Game Rules</title>
+    <link rel="stylesheet" href="rules.css" />
+    <link rel="shortcut icon" href="simon favicon.jpg" type="image/x-icon" />
+  </head>
+  <body>
+    <h1>Simon Game</h1>
+
+    <div class="main">
+      <h2 id="h2">Game Rules And Setup</h2>
+
+      <h2>🕹️ Game Setup</h2>
+      <p>Simon has four colored buttons, each with a unique sound:</p>
+      <div class="colors">
+        <div class="color-box b1">Red</div>
+        <div class="color-box b2">Blue</div>
+        <div class="color-box b3">Green</div>
+        <div class="color-box b4">Yellow</div>
+      </div>
+
+      <h2>📜 Rules</h2>
+      <ul>
+        <li>Simon flashes one button at the start(colour).</li>
+        <li>You must repeat the same button press.</li>
+        <li>Each round adds one new color to the sequence.</li>
+        <li>Repeat the entire sequence in the correct order.</li>
+        <li>
+          If you make a mistake:
+          <ul>
+            <li><strong>Game Over!</strong></li>
+            <li>Click <strong>Restart</strong> to Play Again</li>
+            <!-- <li>In <strong>Strict Mode</strong>: The game ends immediately.</li> -->
+          </ul>
+        </li>
+      </ul>
+      <h2>🎮 Let the game begin!</h2>
+
+      <button id="btn1" type="button">▶️ Play</button>
+      <audio
+        id="start-sound"
+        src="start sound.mp3"
+        preload="auto"
+        style="display: none"
+      ></audio>
+    </div>
+
+    <script src="rules.js"></script>
+  </body>
+</html>

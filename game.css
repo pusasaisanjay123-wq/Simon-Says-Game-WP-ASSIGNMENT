@@ -1,0 +1,50 @@
+body {
+  text-align: center;
+  background-color: whitesmoke;
+}
+
+.btn {
+  height: 150px;
+  width: 150px;
+  border-radius: 20%;
+  border: 7px solid black;
+  margin: 15px;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+}
+
+.red {
+  background-color: #e74c3c;
+}
+
+.yellow {
+  background-color: #f1c40f;
+}
+
+.green {
+  background-color: #2ecc71;
+}
+
+.purple {
+  background-color: #3498db;
+}
+
+.flash {
+  background-color: white;
+}
+#btn1 {
+  display: block;
+  margin: 20px auto 0 auto;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
